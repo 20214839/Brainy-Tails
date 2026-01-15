@@ -1,0 +1,14 @@
+This note contains all C# scripts used in our 2D educational project game Brainy Tails.
+
+These are the key scripts and their brief description:
+- CountingManager.cs / CountingManager_Page2.cs / CountingManager_Page3.cs - Controls counting game logic
+- MedalRewardScreen.cs - This displays the medals after each task has been completed
+- MedalCollectionManager.cs - This manages the saved medals
+- GenderSelection.cs / SubjectController.cs - These handles both the subject and gender selection at the start of the game
+- BackgroundMusicManager.cs - This manages background audio playback
+- ButtonClickSound.cs - Plays button sound effects when buttons are clicked
+- HoverEffect.cs - Adds hover animations to interactive elements
+- PlayerProfile.cs - Stores and retrieves player data
+- TopicPageManager.cs / SubjectPanelController.cs - These scripts manages topic pages and transitions between topic and subjects
+
+All scripts were written and tested in Unity using C# and Visual Studio Code.

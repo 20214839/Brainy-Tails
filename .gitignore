@@ -1,0 +1,12 @@
+Temp/
+Obj/
+Library/
+Logs/
+UserSettings/
+*.csproj
+*.sln
+*.unityproj
+*.pidb
+*.booproj
+*.svd
+.vs/
